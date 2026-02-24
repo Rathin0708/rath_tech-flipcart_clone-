@@ -1,0 +1,32 @@
+[
+    {
+        "id": "c1",
+        "title": "Mobiles",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/644/644458.png"
+    },
+    {
+        "id": "c2",
+        "title": "Electronics",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/3659/3659899.png"
+    },
+    {
+        "id": "c3",
+        "title": "Fashion",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/3050/3050239.png"
+    },
+    {
+        "id": "c4",
+        "title": "Home",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/619/619153.png"
+    },
+    {
+        "id": "c5",
+        "title": "Appliances",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/3659/3659929.png"
+    },
+    {
+        "id": "c6",
+        "title": "Toys",
+        "imageUrl": "https://cdn-icons-png.flaticon.com/512/3082/3082060.png"
+    }
+]

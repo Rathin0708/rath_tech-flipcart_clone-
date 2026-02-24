@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p1",
+    "title": "iPhone 14 Pro Max",
+    "imageUrl": "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&q=80&w=312&h=312",
+    "price": 129999,
+    "oldPrice": 139900,
+    "discount": 7,
+    "category": "Mobiles",
+    "rating": 4.9,
+    "reviewsCount": 1245,
+    "description": "The peak iPhone experience. Dynamic Island, 48MP camera, and the A16 Bionic chip."
+  },
+  {
+    "id": "p2",
+    "title": "Samsung Galaxy S23 Ultra",
+    "imageUrl": "https://images.unsplash.com/photo-1678911820864-e2c567c655d7?auto=format&fit=crop&q=80&w=312&h=312",
+    "price": 109999,
+    "oldPrice": 149999,
+    "discount": 26,
+    "category": "Mobiles",
+    "rating": 4.8,
+    "reviewsCount": 856,
+    "description": "Incredible camera. Powerful processor. Versatile S Pen."
+  },
+  {
+    "id": "p3",
+    "title": "MacBook Pro M2",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714460-4c50d917805d?auto=format&fit=crop&q=80&w=312&h=312",
+    "price": 164999,
+    "oldPrice": 179999,
+    "discount": 18,
+    "category": "Electronics",
+    "rating": 4.7,
+    "reviewsCount": 450,
+    "description": "Supercharged by M2 Pro or M2 Max."
+  },
+  {
+    "id": "p4",
+    "title": "Sony WH-1000XM5",
+    "imageUrl": "https://images.unsplash.com/photo-1670065314415-3e284a775079?auto=format&fit=crop&q=80&w=312&h=312",
+    "price": 26999,
+    "oldPrice": 34999,
+    "discount": 22,
+    "category": "Electronics",
+    "rating": 4.7,
+    "reviewsCount": 2100,
+    "description": "Industry leading noise cancellation."
+  }
+]
